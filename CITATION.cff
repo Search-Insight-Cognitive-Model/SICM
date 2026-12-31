@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or framework, please cite it as below."
+title: "Search Insight Cognitive Model (SICM) Prototype"
+type: software
+authors:
+  - family-names: "Harris"
+    given-names: "Chad"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "0.1.0-prototype"
+date-released: "2026-12-30"
+license: "MIT"
+repository-code: "https://github.com/<your-username>/<your-repo-name>"
+abstract: >
+  Open-research prototype and documentation for SICM, a four-layer,
+  listening-first signal-field framework for analyzing reasoning, curiosity,
+  insight, affect, and prosody in AI-mediated inquiry.
